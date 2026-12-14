@@ -1,0 +1,7 @@
+pandas
+matplotlib
+seaborn
+pytest
+apache-airflow==3.1.5
+openpyxl
+duckdb
